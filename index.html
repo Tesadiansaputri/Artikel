@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Artikel Responsif | Kasus Makan Bergizi Gratis (MBG)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background: #f9fafb;
+      color: #333;
+    }
+    header, footer {
+      background: #eee;
+      padding: 15px;
+      text-align: center;
+    }
+    header nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #0077b6;
+    }
+    main {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 0 15px;
+      background: #fff;
+    }
+    article h1 {
+      color: #0077b6;
+    }
+    figure {
+      text-align: center;
+      margin: 20px 0;
+    }
+    figcaption {
+      font-size: 0.9rem;
+      font-style: italic;
+      margin-top: 5px;
+    }
+    aside {
+      background: #f1f1f1;
+      padding: 10px;
+      margin: 20px 0;
+    }
+    section h2 {
+      margin-top: 30px;
+      color: #0077b6;
+    }
+    .galeri {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+    footer nav a {
+      color: #0077b6;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>EduNews</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Kategori</a>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <h1>Kasus Program Makan Bergizi Gratis (MBG) Jadi Sorotan</h1>
+      <p><strong>Penulis:</strong> Tesa Dian Saputri | <time datetime="2025-10-06">6 Oktober 2025</time></p>
+
+      <!-- Gambar Utama -->
+      <figure>
+        <img 
+          src="img/gambar1.jpg"
+          srcset="img/gambar1.jpg 600w, img/gambar1.jpg 1200w"
+          sizes="(max-width: 600px) 100vw, 800px"
+          alt="Anak-anak sekolah dalam program MBG"
+          width="800"
+          height="400"
+          loading="eager">
+        <figcaption>Gambar 1. Program MBG sedang berjalan di salah satu sekolah dasar.</figcaption>
+      </figure>
+
+      <p>Program Makan Bergizi Gratis (MBG) yang diluncurkan pemerintah mulai menuai sorotan. 
+      Meski tujuannya mulia untuk meningkatkan gizi anak sekolah, implementasi di lapangan masih menghadapi berbagai kendala.</p>
+
+      <p>Beberapa kasus yang muncul di antaranya distribusi makanan yang tidak merata, kualitas menu yang dipertanyakan, hingga dugaan penyalahgunaan anggaran. 
+      Pemerintah menegaskan bahwa evaluasi terus dilakukan agar tujuan utama program, yaitu meningkatkan kesehatan dan konsentrasi belajar siswa, tetap tercapai.</p>
+
+      <aside>
+        <h3>Baca Juga</h3>
+        <ul>
+          <li><a href="#">Evaluasi Program MBG di Daerah</a></li>
+          <li><a href="#">Peran Gizi dalam Prestasi Anak</a></li>
+        </ul>
+      </aside>
+    </article>
+
+    <!-- Galeri Foto -->
+    <section>
+      <h2>Galeri Foto Terkait</h2>
+      <div class="galeri">
+        <figure>
+          <img src="img/gambar2.jpg" alt="Menu MBG di sekolah" width="300" height="200" loading="lazy">
+          <figcaption>Menu makan bergizi gratis untuk siswa SD.</figcaption>
+        </figure>
+        <figure>
+          <img src="img/gambar3.jpg" alt="Siswa menerima makan siang MBG" width="300" height="200" loading="lazy">
+          <figcaption>Anak-anak antre dengan tertib untuk mendapatkan makanan.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 EduNews. Hak Cipta Dilindungi.</p>
+    <nav>
+      <a href="#top">⬆ Kembali ke Atas</a>
+    </nav>
+  </footer>
+
+</body>
+</html>
